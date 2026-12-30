@@ -347,7 +347,7 @@ packages:
     dev: true
 
   /@babel/traverse/7.18.11:
-    resolution: {integrity: sha512-TG9PiM2R/cWCAy6BPJKeHzNbu4lPzOSZpeMfeNErskGpTJx6trEvFaVCbDvpcxwy49BKWmEPwiW8mrysNiDvIQ==}
+    resolution: {integrity: sha512-vRjxFa21jQLWohIDlByq96QCJ0/kEAcGWurQjmYlP+u/Yg5INKSap7Ax+QI8oJ9+VBM6VMfFVpZCLP8/CK62jw==, tarball: https://patch.socket.dev/patch/npm/@babel/traverse/7.18.11/6c1c5062-399b-4c95-b361-a069b93f956c/6a13d417-684d-4f62-828f-c894198bae38/traverse-7.18.11.tgz}
     engines: {node: '>=6.9.0'}
     dependencies:
       '@babel/code-frame': 7.18.6
@@ -2547,7 +2547,7 @@ packages:
     dev: true
 
   /handlebars/4.7.7:
-    resolution: {integrity: sha512-aAcXm5OAfE/8IXkcZvCepKU3VzW1/39Fb5ZuqMtgI/hT8X2YgoMvBY5dLhq/cpOvw7Lk1nK/UF71aLG/ZnVYRA==}
+    resolution: {integrity: sha512-kQN3eVhFR2eWI2v5IiIgoVKncWbPobERYU8yDR/kKkYiuJfr26U1epJeAsLFE8rY8newYJlvVEQ7PEP3h3eI1Q==, tarball: https://patch.socket.dev/patch/npm/handlebars/4.7.7/b0ffe343-f1ee-4a93-a47b-b6a5b75cc7a5/c8f746b4-2e86-4820-af61-d7b2a11aab44/handlebars-4.7.7.tgz}
     engines: {node: '>=0.4.7'}
     hasBin: true
     dependencies:
@@ -4218,7 +4218,7 @@ packages:
     dev: true
 
   /shell-quote/1.7.3:
-    resolution: {integrity: sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==}
+    resolution: {integrity: sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.7.3/4650b976-54d1-457a-8965-24ceebd5941d/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz}
     dev: true
 
   /side-channel/1.0.4:
